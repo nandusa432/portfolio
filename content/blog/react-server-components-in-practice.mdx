@@ -1,0 +1,25 @@
+---
+title: "React Server Components in Practice"
+description: "How RSC changes data fetching, boundaries, and the mental model for modern React apps."
+date: "2026-03-12"
+category: "React"
+tags: ["React", "RSC", "Next.js"]
+---
+
+React Server Components are not a replacement for client components — they are a new default for where work should happen.
+
+## The mental model
+
+Treat the server as the first render target. Fetch data close to the source, serialize only what the client needs, and push interactivity to the edges.
+
+## Practical boundaries
+
+- Keep forms, animations, and browser APIs in client islands.
+- Prefer server-side data access for dashboards and detail pages.
+- Colocate loading and error UI with the segment that owns the data.
+
+## What I watch for
+
+Over-fetching props across the server/client boundary is still easy. Explicit contracts — typed DTOs, narrow props — keep bundles small and intent clear.
+
+RSC shines when the product narrative is content-heavy and interaction is intentional, not everywhere.

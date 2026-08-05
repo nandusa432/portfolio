@@ -1,0 +1,66 @@
+import type { ExperienceItem } from "@/types";
+
+export const experience: ExperienceItem[] = [
+  {
+    id: "aai",
+    company: "AAI Solutions",
+    role: "Junior Full Stack Engineer",
+    start: "Oct 2025",
+    end: "Jun 2026",
+    responsibilities: [
+      "Built and optimized Learning Management System applications with scalable, high-performance architectures.",
+      "Designed responsive interfaces supporting multiple business workflows with modern frontend tooling.",
+      "Planned tasks, assigned work, conducted code reviews, and provided technical guidance to the engineering team.",
+      "Collaborated with QA, support, product stakeholders, and clients to gather requirements and validate releases.",
+      "Coordinated sprint execution and delivery milestones using Agile methodologies.",
+      "Partnered with UI/UX designers to improve usability and optimize critical user workflows.",
+      "Integrated RESTful APIs and optimized application performance for scalability and maintainability.",
+      "Leveraged AI-assisted development and prompt engineering to accelerate debugging and documentation.",
+    ],
+    technologies: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs",
+      "Agile",
+      "Cursor",
+    ],
+    achievements: [
+      "Led feature delivery on LMS platforms while mentoring teammates through reviews and technical guidance.",
+      "Strengthened cross-functional collaboration and engineering practices that improved delivery efficiency.",
+      "Used AI tooling to shorten debug cycles and raise documentation quality without sacrificing code rigor.",
+    ],
+  },
+  {
+    id: "ile",
+    company: "iLearningEngines",
+    role: "Software Engineer",
+    start: "Nov 2021",
+    end: "Feb 2025",
+    responsibilities: [
+      "Implemented and optimized UI components for a production LMS platform using React.js.",
+      "Designed stored procedures and RESTful APIs for efficient backend communication and data handling.",
+      "Collaborated with Technical Architects and Product Owners to translate requirements into scalable solutions.",
+      "Participated in Agile Scrum ceremonies including stand-ups, sprint planning, and retrospectives.",
+      "Delivered product enhancements focused on scalability, performance, and maintainability.",
+      "Diagnosed production issues by analyzing logs, debugging code, and shipping reliable fixes.",
+    ],
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Material UI",
+      "Git",
+      "Agile Scrum",
+    ],
+    achievements: [
+      "Owned end-to-end UI feature work across a multi-year LMS product lifecycle.",
+      "Improved system reliability by diagnosing and resolving production defects with measurable stability gains.",
+      "Contributed architectural discussions that improved long-term scalability of platform modules.",
+    ],
+  },
+];

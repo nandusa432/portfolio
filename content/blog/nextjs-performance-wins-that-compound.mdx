@@ -1,0 +1,23 @@
+---
+title: "Next.js Performance: Wins That Compound"
+description: "A practical checklist for shipping fast App Router experiences."
+date: "2025-12-04"
+category: "Performance"
+tags: ["Next.js", "Performance", "Web Vitals"]
+---
+
+Performance is a product feature. Users feel it before they read a single headline.
+
+## Cheap wins first
+
+- Prefer Server Components by default.
+- Dynamic-import heavy visuals and command palettes.
+- Size images deliberately; skip decoration that is not content.
+
+## Motion with a budget
+
+Animations should clarify hierarchy, not prove the framework. Honor `prefers-reduced-motion` and keep transforms on the compositor.
+
+## Measure what matters
+
+Lighthouse is a flashlight, not a trophy. Pair it with real navigation timing on the routes recruiters and users actually hit.

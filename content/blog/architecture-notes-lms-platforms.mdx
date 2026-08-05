@@ -1,0 +1,21 @@
+---
+title: "Architecture Notes from Building LMS Platforms"
+description: "Lessons on modularity, roles, and reporting from years inside learning systems."
+date: "2025-11-08"
+category: "Architecture"
+tags: ["Architecture", "LMS", "Systems"]
+---
+
+Learning platforms look simple until enrollment, assessments, and reporting collide.
+
+## Separate learning from operations
+
+Learner experiences want calm focus. Admin experiences want density and filters. Sharing a design system is good; sharing the same information architecture is usually not.
+
+## Reporting is its own domain
+
+Operational reports often need different query patterns than transactional UI. Stored procedures or dedicated read models can keep product pages snappy while analytics stay correct.
+
+## Role clarity prevents chaos
+
+Explicit role matrices beat ad-hoc permission checks. When Product asks for “just one more exception,” the matrix makes the cost visible.
