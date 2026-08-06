@@ -3,25 +3,13 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useTheme } from "next-themes";
-import {
-  Menu,
-  Moon,
-  Sun,
-  Volume2,
-  VolumeX,
-  Command as CommandIcon,
-  X,
-} from "lucide-react";
+import { Menu, Moon, Sun, Volume2, VolumeX, X } from "lucide-react";
 import { SITE, NAV_LINKS } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useSound } from "@/components/providers/sound-provider";
 
-export function SiteHeader({
-  onOpenCommand,
-}: {
-  onOpenCommand: () => void;
-}) {
+export function SiteHeader() {
   const { resolvedTheme, setTheme } = useTheme();
   const { enabled, toggle, play } = useSound();
   const [scrolled, setScrolled] = useState(false);
@@ -51,8 +39,8 @@ export function SiteHeader({
           className="inline-flex items-center gap-2 text-sm font-semibold tracking-tight"
           onClick={() => play()}
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-primary/15 text-primary">
-            <span className="text-xs font-bold">N</span>
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#6366F1]/20 text-[#6366F1]">
+            <span className="text-xs font-bold leading-none">N</span>
           </span>
           {SITE.name}
         </Link>
@@ -74,17 +62,6 @@ export function SiteHeader({
         </nav>
 
         <div className="flex items-center gap-1">
-          <Button
-            variant="ghost"
-            size="icon"
-            aria-label="Open command palette"
-            onClick={() => {
-              play();
-              onOpenCommand();
-            }}
-          >
-            <CommandIcon className="h-4 w-4" />
-          </Button>
           <Button
             variant="ghost"
             size="icon"

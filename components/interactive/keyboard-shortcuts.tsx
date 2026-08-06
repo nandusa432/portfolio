@@ -27,12 +27,6 @@ export function KeyboardShortcutsHelp() {
         </DialogHeader>
         <ul className="space-y-3 text-sm text-muted-foreground">
           <li className="flex justify-between gap-4">
-            <span>Command palette</span>
-            <kbd className="rounded bg-muted px-2 py-0.5 font-mono text-xs text-foreground">
-              Ctrl / ⌘ K
-            </kbd>
-          </li>
-          <li className="flex justify-between gap-4">
             <span>Shortcuts help</span>
             <kbd className="rounded bg-muted px-2 py-0.5 font-mono text-xs text-foreground">
               ?

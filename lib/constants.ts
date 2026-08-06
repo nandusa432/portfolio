@@ -13,12 +13,12 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/in/nandu-s-a-18230b1b4/",
   resumePath: "/resume/Nandu_SA_Resume.pdf",
   heroImages: {
-    light: "/images/light dashboard.png",
-    dark: "/images/dark dashboard.png",
+    light: "/images/light-dashboard.png",
+    dark: "/images/dark-dashboard.png",
   },
   commonImages: {
-    light: "/images/light common.png",
-    dark: "/images/dark common.png",
+    light: "/images/light-common.png",
+    dark: "/images/dark-common.png",
   },
   roles: [
     "Full Stack Engineer",
