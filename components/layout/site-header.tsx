@@ -80,6 +80,7 @@ export function SiteHeader() {
           <Button
             variant="ghost"
             size="icon"
+            className="relative z-10 text-foreground"
             aria-label="Toggle theme"
             onClick={() => {
               play();

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Use next-themes .dark class (not OS prefers-color-scheme) for dark: utilities */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #f4f5f9;
   --foreground: #0f1117;
