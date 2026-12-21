@@ -18,7 +18,7 @@ export const defaultMetadata: Metadata = {
     "TypeScript",
     "Prompt Engineer",
     "Trivandrum",
-    "Nandu S A",
+    "Nandu Darshan",
   ],
   authors: [{ name: SITE.name, url: SITE.url }],
   creator: SITE.name,

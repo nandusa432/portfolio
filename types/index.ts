@@ -51,17 +51,3 @@ export interface Project {
   year: string;
   category: string;
 }
-
-export interface BlogFrontmatter {
-  title: string;
-  description: string;
-  date: string;
-  category: "React" | "Node" | "AI" | "Architecture" | "Performance";
-  readingTime: string;
-  tags: string[];
-}
-
-export interface BlogPost extends BlogFrontmatter {
-  slug: string;
-  content: string;
-}

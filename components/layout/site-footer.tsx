@@ -21,9 +21,6 @@ export function SiteFooter() {
           <a href={`mailto:${SITE.email}`} className="hover:text-foreground">
             Email
           </a>
-          <Link href="/blog" className="hover:text-foreground">
-            Blog
-          </Link>
         </div>
         <p className="text-xs text-muted-foreground">
           © {new Date().getFullYear()} {SITE.name}. Built with intention.

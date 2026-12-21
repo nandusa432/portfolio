@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {
   Bot,
   Sparkles,
@@ -76,12 +75,6 @@ export function AISection() {
                   docs — paired with human review for architecture and security.
                 </p>
               </div>
-              <Link
-                href="/blog/prompt-engineering-for-shipping-software"
-                className="mt-6 text-sm font-medium text-primary hover:underline"
-              >
-                Read the essay →
-              </Link>
             </article>
           </SectionReveal>
         </div>

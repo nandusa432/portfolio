@@ -5,7 +5,6 @@ import { SkillsSection } from "@/components/sections/skills";
 import { ProjectsSection } from "@/components/sections/projects";
 import { AISection } from "@/components/sections/ai";
 import { ContactSection } from "@/components/sections/contact";
-import { BlogTeaser } from "@/components/sections/blog-teaser";
 
 export default function HomePage() {
   return (
@@ -16,7 +15,6 @@ export default function HomePage() {
       <SkillsSection />
       <ProjectsSection />
       <AISection />
-      <BlogTeaser />
       <ContactSection />
     </>
   );

@@ -1,6 +1,6 @@
 export const SITE = {
-  name: "Nandu S A",
-  title: "Nandu S A — Full Stack Engineer",
+  name: "Nandu Darshan",
+  title: "Nandu Darshan — Full Stack Engineer",
   description:
     "I build scalable, high-performance web applications with exceptional user experiences.",
   url: "https://nandusa.dev",
@@ -11,7 +11,7 @@ export const SITE = {
   github: "https://github.com/nandusa432",
   githubUser: "nandusa432",
   linkedin: "https://www.linkedin.com/in/nandu-s-a-18230b1b4/",
-  resumePath: "/resume/Nandu_SA_Resume.pdf",
+  resumePath: "/resume/NANDU_DARSHAN%20RESUME.pdf",
   heroImages: {
     light: "/images/light-dashboard.png",
     dark: "/images/dark-dashboard.png",
@@ -35,7 +35,6 @@ export const NAV_LINKS = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#ai", label: "AI" },
-  { href: "/blog", label: "Blog" },
   { href: "#contact", label: "Contact" },
 ] as const;
 
